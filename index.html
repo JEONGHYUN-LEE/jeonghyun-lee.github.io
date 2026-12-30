@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jeonghyun Lee</title>
+  <meta name="description" content="Homepage and publications of Jeonghyun Lee">
+  <style>
+    :root { color-scheme: light dark; --text: #1f2328; --muted: #59636e; --link: #0b57d0; --line: #d8dee4; --bg: #ffffff; }
+    @media (prefers-color-scheme: dark) {
+      :root { --text: #e6edf3; --muted: #9da7b3; --link: #8ab4f8; --line: #30363d; --bg: #0d1117; }
+    }
+    body { max-width: 760px; margin: 0 auto; padding: 48px 20px 64px; background: var(--bg); color: var(--text);
+           font: 16px/1.6 system-ui, -apple-system, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }
+    h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 4px; }
+    h2 { font-size: 1.25rem; margin: 40px 0 16px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+    p { margin: 0 0 8px; }
+    a { color: var(--link); }
+    .muted { color: var(--muted); }
+    .profile { display: flex; align-items: center; gap: 24px; }
+    .profile img { width: 144px; height: 144px; border-radius: 16px; object-fit: cover; flex: none; }
+    .bio { margin-top: 20px; }
+    @media (max-width: 480px) { .profile { gap: 16px; } .profile img { width: 96px; height: 96px; border-radius: 12px; } }
+    @media (max-width: 360px) { .profile img { width: 76px; height: 76px; } }
+    ul.pubs { list-style: none; margin: 0; padding: 0; }
+    ul.pubs li { margin: 0 0 24px; }
+    .title { font-weight: 600; }
+    .me { font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+    .links a { margin-right: 12px; white-space: nowrap; }
+  </style>
+</head>
+<body>
+
+  <header class="profile">
+    <img src="images/profile.jpg" alt="Profile picture" width="144" height="144">
+    <div>
+      <h1>Jeonghyun Lee</h1>
+      <p><a href="mailto:jeonghyun.ai@gmail.com">jeonghyun.ai@gmail.com</a></p>
+    </div>
+  </header>
+  <p class="bio">I am a researcher in AI security, with a focus on Security for AI. My recent interests are attacks on large language models (LLMs), such as prompt injection and model extraction, and techniques to defend against them.</p>
+
+  <h2>Publications</h2>
+  <ul class="pubs">
+
+    <li>
+      <div class="title">PolyClone: Probe-Anchored Multi-Domain Model Extraction</div>
+      <div><span class="me">Jeonghyun Lee</span>, Seungjin Ryu</div>
+      <div class="muted">arXiv 2026</div>
+      <div class="links">
+        <a href="https://arxiv.org/abs/2612.31139">[paper]</a>
+      </div>
+    </li>
+
+    <li>
+      <div class="title">Cluster-Guided Adversarial Perturbations for Robust Contrastive Learning</div>
+      <div>Seongyun Seo, Sungmin Han, <span class="me">Jeonghyun Lee</span>, Sangkyun Lee</div>
+      <div class="muted">WACV 2026</div>
+      <div class="links">
+        <a href="https://openaccess.thecvf.com/content/WACV2026/papers/Seo_Cluster-Guided_Adversarial_Perturbations_for_Robust_Contrastive_Learning_WACV_2026_paper.pdf">[paper]</a>
+      </div>
+    </li>
+
+    <li>
+      <div class="title">CERBEROS: Compression-Based Efficient and Robust Optimized Security for Model Stealing Defense</div>
+      <div>Sohyun Keum, <span class="me">Jeonghyun Lee</span>, Sangkyun Lee</div>
+      <div class="muted">IEEE Access 2025</div>
+      <div class="links">
+        <a href="https://ieeexplore.ieee.org/document/11193757">[paper]</a>
+      </div>
+    </li>
+
+    <li>
+      <div class="title">Contrast-CAT: Contrasting Activations for Enhanced Interpretability in Transformer-based Text Classifiers</div>
+      <div>Sungmin Han, <span class="me">Jeonghyun Lee</span>, Sangkyun Lee</div>
+      <div class="muted">UAI 2025</div>
+      <div class="links">
+        <a href="https://proceedings.mlr.press/v286/han25a.html">[paper]</a>
+      </div>
+    </li>
+
+    <li>
+      <div class="title">SwiftThief: Enhancing Query Efficiency of Model Stealing by Contrastive Learning</div>
+      <div><span class="me">Jeonghyun Lee</span>, Sungmin Han, Sangkyun Lee</div>
+      <div class="muted">IJCAI 2024</div>
+      <div class="links">
+        <a href="https://www.ijcai.org/proceedings/2024/0047.pdf">[paper]</a>
+        <!-- When papers/swiftthief_supp.pdf is ready, move the next line out of this comment.
+        <a href="papers/swiftthief_supp.pdf">[supp]</a>
+        -->
+      </div>
+    </li>
+
+    <li>
+      <div class="title">Activation Fine-Tuning of Convolutional Neural Networks for Improved Input Attribution Based on Class Activation Maps</div>
+      <div>Sungmin Han, <span class="me">Jeonghyun Lee</span>, Sangkyun Lee</div>
+      <div class="muted">Applied Sciences 2022</div>
+      <div class="links">
+        <a href="https://www.mdpi.com/2076-3417/12/24/12961">[paper]</a>
+      </div>
+    </li>
+
+    <li>
+      <div class="title">Model Stealing Defense against Exploiting Information Leak through the Interpretation of Deep Neural Nets</div>
+      <div><span class="me">Jeonghyun Lee</span>, Sungmin Han, Sangkyun Lee</div>
+      <div class="muted">IJCAI 2022</div>
+      <div class="links">
+        <a href="https://www.ijcai.org/proceedings/2022/0100.pdf">[paper]</a>
+        <a href="papers/deepdefense_supp.pdf">[supp]</a>
+      </div>
+    </li>
+
+    <li>
+      <div class="title">Robust CNN Compression Framework for Security-Sensitive Embedded Systems</div>
+      <div><span class="me">Jeonghyun Lee</span>, Sangkyun Lee</div>
+      <div class="muted">Applied Sciences 2021</div>
+      <div class="links">
+        <a href="https://www.mdpi.com/2076-3417/11/3/1093">[paper]</a>
+      </div>
+    </li>
+
+    <li>
+      <div class="title">Compressed Learning of Deep Neural Networks for OpenCL-Capable Embedded Systems</div>
+      <div>Sangkyun Lee, <span class="me">Jeonghyun Lee</span></div>
+      <div class="muted">Applied Sciences 2019</div>
+      <div class="links">
+        <a href="https://www.mdpi.com/2076-3417/9/8/1669">[paper]</a>
+      </div>
+    </li>
+
+  </ul>
+
+</body>
+</html>
